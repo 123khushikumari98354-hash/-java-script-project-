@@ -1,0 +1,137 @@
+/* Reset + Base */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+  text-align: center;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+/* Heading */
+h2 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Input Field */
+input {
+  padding: 12px 15px;
+  width: 280px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+input:focus {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #fff;
+}
+
+/* Buttons */
+button {
+  padding: 12px 22px;
+  margin: 10px;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Card UI (Glassmorphism 🔥) */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 20px auto;
+  padding: 20px;
+  width: 320px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  color: white;
+  text-align: left;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  transition: 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Card Hover Effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* Glow Border Effect */
+.card::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: linear-gradient(45deg, #ff00cc, #3333ff, #00ffcc);
+  top: -50%;
+  left: -50%;
+  z-index: 0;
+  opacity: 0.2;
+  animation: rotate 6s linear infinite;
+}
+
+.card * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Animation */
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Text Styling */
+.card p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* Scrollbar (premium touch 😎) */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff6a00;
+  border-radius: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+  input {
+    width: 90%;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
